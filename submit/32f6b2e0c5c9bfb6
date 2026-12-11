@@ -1,0 +1,8 @@
+: 1
+name: libboost-hash2
+version: 1.91.0
+type: lib,binless
+language: c++
+project: boost
+summary: An extensible hashing framework
+license: BSL-1.0; Boost Software License 1.0.

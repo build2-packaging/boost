@@ -1,0 +1,8 @@
+: 1
+name: libboost-mqtt5
+version: 1.91.0
+type: lib,binless
+language: c++
+project: boost
+summary: MQTT5 client library built on top of Boost.Asio
+license: BSL-1.0; Boost Software License 1.0.
